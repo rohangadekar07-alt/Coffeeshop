@@ -13,6 +13,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import * as Location from 'expo-location';
 import { COLORS } from '../constants/colors';
+import BackgroundDesign from '../components/BackgroundDesign';
 
 const { width } = Dimensions.get('window');
 
@@ -77,6 +78,7 @@ export default function LocationSelectionScreen({ navigation }) {
 
     return (
         <View style={styles.container}>
+            <BackgroundDesign variant="light" />
             <StatusBar barStyle="dark-content" backgroundColor="#FFFFFF" />
 
             {/* Header */}

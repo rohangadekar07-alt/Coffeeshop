@@ -12,6 +12,7 @@ import {
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { COLORS } from '../constants/colors';
 import { FavoritesContext } from '../store/FavoritesContext';
+import BackgroundDesign from '../components/BackgroundDesign';
 
 export default function CoffeeDetailsScreen({ route, navigation }) {
     const { item } = route.params;
@@ -26,6 +27,7 @@ export default function CoffeeDetailsScreen({ route, navigation }) {
 
     return (
         <View style={styles.container}>
+            <BackgroundDesign variant="light" />
             <StatusBar barStyle="dark-content" backgroundColor="#FFFFFF" />
 
             {/* Header */}
@@ -121,7 +123,7 @@ export default function CoffeeDetailsScreen({ route, navigation }) {
             <View style={styles.bottomBar}>
                 <View style={styles.priceContainer}>
                     <Text style={styles.priceLabel}>Price</Text>
-                    <Text style={styles.priceValue}>$ {item.price.toFixed(2)}</Text>
+                    <Text style={styles.priceValue}>₹ {item.price.toFixed(2)}</Text>
                 </View>
                 <TouchableOpacity style={styles.buyButton}>
                     <Text style={styles.buyButtonText}>Buy Now</Text>
